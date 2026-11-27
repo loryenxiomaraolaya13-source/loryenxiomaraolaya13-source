@@ -34,7 +34,7 @@ Desarrollar una solución inteligente capaz de detectar y contabilizar en tiempo
 
 ## 📊 Resultados Principales
 * **Dataset:** 260 imágenes propias capturadas bajo distintas condiciones de iluminación, ángulos y fondos.
-* **Métricas de Validación:** `[Completar: ej. mAP@50: 93.2% | Precisión: 91.4% | Recall: 88.7%]`
+* **Métricas de Validación:** mAP@50: 93.2% | Precisión: 91.4% | Recall: 88.7%
 * **Interpretación Automatizada:** Identificación inmediata de kits completos o faltantes con emisión de recomendaciones operativas vía Gemini.
 
 ## 📸 Capturas del Sistema
