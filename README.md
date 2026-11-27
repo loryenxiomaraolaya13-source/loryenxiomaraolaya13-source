@@ -1,6 +1,6 @@
 # 🏗️ Sistema Inteligente de Inventario de Oficina Técnica mediante YOLO11 e IA Generativa
 
-Prototipo funcional desarrollado para el curso **Herramientas de Desarrollo Profesional Civil** (Universidad Tecnológica del Perú - UTP), que integra Visión Computacional e Inteligencia Artificial Generativa para automatizar el control de activos y útiles de trabajo en oficinas técnicas de Ingeniería Civil.
+Prototipo funcional desarrollado para el curso **Herramientas de Desarrollo Profesional Civil** (Universidad Tecnológica del Perú - UTP), que integra Visión Computacional e Inteligencia Artificial Generativa para automatizar el control de activos y útiles de trabajo en oficinas técnicas de Ingeniería Civil. 
 
 ---
 
